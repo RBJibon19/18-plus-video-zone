@@ -1,119 +1,41 @@
 <!doctype html>
 <html lang="bn">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#e83e8c">
-  <title>18+ Video Zone | Community</title>
-  <style>
-    :root{--pink:#e83e8c;--deep:#b91c65;--pale:#fff0f6;--ink:#30232a;--muted:#786a72;--line:#f4d7e4;--white:#fff}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fffafd;color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-    a{color:inherit;text-decoration:none}.top{background:var(--pink);color:white;text-align:center;padding:8px 14px;font-size:13px}
-    header{position:sticky;top:0;z-index:5;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-    .nav{max-width:1120px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-    .brand{font-weight:850;font-size:21px;color:var(--deep);letter-spacing:-.6px}.brand span{color:var(--pink)}
-    .links{display:flex;gap:17px;align-items:center;flex-wrap:wrap;font-size:14px;color:#5e4a54}
-    .links a:hover{color:var(--pink)}.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;padding:11px 19px;background:var(--pink);color:white;font-weight:700;cursor:pointer}
-    .btn:hover{background:var(--deep)}.btn.outline{background:white;color:var(--pink);border:1px solid var(--pink)}
-    main{max-width:1120px;margin:auto;padding:28px 20px 70px}
-    .hero{background:linear-gradient(120deg,#fff0f6,#ffe0ed 58%,#fff7fb);border:1px solid var(--line);border-radius:28px;padding:clamp(28px,6vw,66px);display:grid;grid-template-columns:1.4fr .8fr;gap:25px;align-items:center;overflow:hidden}
-    .eyebrow{color:var(--deep);font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase}
-    h1{font-size:clamp(34px,5vw,58px);line-height:1.08;letter-spacing:-2px;margin:12px 0}
-    .hero p{color:#6d5963;line-height:1.75;max-width:600px}.hero-art{min-height:210px;border-radius:24px;background:linear-gradient(145deg,#f7a7ca,#e83e8c);display:grid;place-items:center;color:white;font-size:clamp(52px,8vw,92px);box-shadow:inset 0 0 50px #ffffff40}
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-    section{padding-top:58px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:14px;margin-bottom:18px}
-    h2{font-size:27px;margin:0 0 6px;letter-spacing:-.7px}.sub{color:var(--muted);font-size:14px;margin:0}
-    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-    .tile{border:1px solid var(--line);background:white;border-radius:18px;padding:20px;min-height:135px;box-shadow:0 8px 24px #9b41630a}
-    .tile .ico{font-size:27px}.tile h3{margin:12px 0 5px;font-size:16px}.tile p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
-    .locked{background:linear-gradient(140deg,#fff,#fff0f6);text-align:center;padding:32px;border:1px dashed #e8a8c5;border-radius:22px}
-    .locked .lock{font-size:35px}.locked h3{margin:10px 0}.locked p{color:var(--muted);font-size:14px;line-height:1.6;max-width:570px;margin:0 auto 18px}
-    .plans{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.plan{background:white;border:1px solid var(--line);border-radius:20px;padding:24px}.plan.featured{border:2px solid var(--pink);background:linear-gradient(160deg,#fff,#fff4f9)}
-    .plan h3{margin:0 0 8px}.plan p{color:var(--muted);font-size:14px;line-height:1.6}
-    .notice{margin-top:36px;padding:17px 20px;background:#fff5e8;border:1px solid #f4dfbd;border-radius:14px;color:#76552d;font-size:13px;line-height:1.6}
-    footer{border-top:1px solid var(--line);padding:25px 20px;text-align:center;color:var(--muted);font-size:13px}
-    .modal{position:fixed;inset:0;z-index:20;background:#24121dcc;display:grid;place-items:center;padding:20px}
-    .modal-card{max-width:440px;width:100%;background:white;border-radius:22px;padding:28px;text-align:center;box-shadow:0 20px 70px #0004}
-    .modal-card h2{font-size:25px}.modal-card p{font-size:14px;line-height:1.65;color:var(--muted)}
-    .modal-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px}
-    @media(max-width:760px){.nav{align-items:flex-start;flex-direction:column}.links{gap:12px}.hero{grid-template-columns:1fr}.hero-art{min-height:130px}.grid{grid-template-columns:repeat(2,1fr)}.plans{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}}
-    @media(max-width:390px){.grid{grid-template-columns:1fr}}
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101014">
+<title>18+ VIDEO GROUP | Adult Video, Photo & Stories</title>
+<style>
+:root{--bg:#0c0c10;--panel:#17171e;--panel2:#20202a;--pink:#ed287b;--pink2:#ff5599;--muted:#a5a3ad;--line:#30303a;--white:#f8f7fa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}
+.age{position:fixed;inset:0;background:#08080cf2;z-index:50;display:grid;place-items:center;padding:20px}.agebox{max-width:430px;background:#191920;border:1px solid #393943;border-radius:22px;padding:30px;text-align:center;box-shadow:0 20px 70px #0009}.ageicon{font-size:48px}.age h2{margin:12px 0}.age p{color:var(--muted);font-size:14px;line-height:1.7}.btn{border:0;border-radius:9px;background:var(--pink);color:white;font-weight:750;padding:12px 18px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}.btn:hover{background:var(--pink2)}.btn.secondary{background:#2b2b35;border:1px solid #41414c}
+header{position:sticky;top:0;z-index:10;background:#101014ed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{max-width:1200px;margin:auto;padding:14px 20px;display:flex;align-items:center;gap:24px}.logo{font-size:22px;font-weight:900;white-space:nowrap;letter-spacing:-.7px}.logo b{color:var(--pink)}.navlinks{display:flex;gap:20px;color:#d0ced5;font-size:14px}.navlinks a:hover{color:var(--pink2)}.navright{margin-left:auto;display:flex;gap:10px;align-items:center}.search{display:flex;background:#202028;border:1px solid #363640;border-radius:9px;overflow:hidden}.search input{width:190px;background:transparent;border:0;outline:0;color:white;padding:10px 12px}.search button{border:0;background:var(--pink);color:white;padding:0 13px;cursor:pointer}
+main{max-width:1200px;margin:auto;padding:26px 20px 70px}.hero{position:relative;overflow:hidden;min-height:270px;border-radius:18px;padding:clamp(26px,5vw,52px);background:radial-gradient(circle at 85% 25%,#7c1749 0,transparent 33%),linear-gradient(115deg,#29101e,#17131e 60%,#24101c);border:1px solid #51233a;display:flex;align-items:center}.hero:after{content:"18+";position:absolute;right:7%;font-size:clamp(100px,20vw,220px);font-weight:1000;color:#ffffff0a;line-height:1;pointer-events:none}.eyebrow{color:#ff72a9;font-size:12px;font-weight:800;letter-spacing:2px}.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.08;margin:12px 0;max-width:620px}.hero p{color:#c6b8c0;line-height:1.7;max-width:570px;font-size:15px}.hero .btn{margin-top:10px}
+.section{padding-top:38px}.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:17px}.sectionhead h2{font-size:23px;margin:0 0 4px}.sectionhead p{margin:0;color:var(--muted);font-size:13px}.more{font-size:13px;color:#ff6da6}.chips{display:flex;gap:9px;flex-wrap:wrap}.chip{border:1px solid #373741;background:#191920;border-radius:999px;padding:9px 15px;color:#d6d3da;font-size:13px;cursor:pointer}.chip.active,.chip:hover{background:#4b1730;border-color:#a82b61;color:#ff8bb8}
+.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:15px}.poster{min-width:0}.cover{aspect-ratio:2/3;border-radius:12px;background:linear-gradient(145deg,#292934,#181820);border:1px solid #34343f;display:grid;place-items:center;color:#656571;font-size:42px;position:relative;overflow:hidden}.cover:after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(transparent,#0008)}.tag{position:absolute;top:9px;left:9px;background:var(--pink);color:white;border-radius:5px;padding:4px 7px;font-size:10px;font-weight:800;z-index:1}.poster h3{font-size:14px;margin:9px 0 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.poster small{color:var(--muted);font-size:12px}.empty{grid-column:1/-1;border:1px dashed #41414d;background:#15151b;border-radius:13px;text-align:center;padding:27px;color:var(--muted);font-size:14px}
+.storygrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.story{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}.story .symbol{font-size:24px}.story h3{font-size:16px;margin:10px 0 5px}.story p{font-size:13px;color:var(--muted);line-height:1.6;margin:0}
+.admin{display:flex;align-items:center;justify-content:space-between;gap:20px;background:linear-gradient(110deg,#25101c,#17171e);border:1px solid #54233a;border-radius:14px;padding:22px}.admin h2{font-size:19px;margin:0 0 6px}.admin p{color:var(--muted);font-size:13px;margin:0}
+.notice{margin-top:28px;padding:16px;border-radius:10px;background:#201a13;border:1px solid #594327;color:#d6c09b;font-size:12px;line-height:1.7}
+footer{border-top:1px solid var(--line);padding:26px 20px;text-align:center;color:#777681;font-size:12px}
+@media(max-width:900px){.cards{grid-template-columns:repeat(4,minmax(0,1fr))}.navlinks{display:none}.search input{width:145px}}
+@media(max-width:620px){.nav{padding:12px 14px;gap:10px}.logo{font-size:18px}.search input{width:105px;padding:9px}.navright .btn{padding:9px 11px;font-size:12px}.hero{min-height:245px}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.storygrid{grid-template-columns:1fr}.sectionhead h2{font-size:20px}.admin{align-items:flex-start;flex-direction:column}main{padding:18px 14px 50px}}
+</style>
 </head>
 <body>
-  <div class="top">18+ Community • Respect • Consent • Safety</div>
-  <header>
-    <nav class="nav" aria-label="প্রধান নেভিগেশন">
-      <a class="brand" href="#home">18+ <span>Video Zone</span></a>
-      <div class="links">
-        <a href="#home">হোম</a><a href="#photos">Photos</a><a href="#videos">Videos</a><a href="#categories">Categories</a><a href="#membership">Membership</a><a href="#account">Login / Register</a>
-      </div>
-    </nav>
-  </header>
-  <main>
-    <section class="hero" id="home">
-      <div>
-        <div class="eyebrow">A community built around safety</div>
-        <h1>Welcome to<br><span style="color:var(--pink)">18+ Video Zone</span></h1>
-        <p>প্রাপ্তবয়স্ক সদস্যদের জন্য একটি কমিউনিটি প্ল্যাটফর্মের প্রাথমিক নকশা। নিরাপত্তা, সম্মতি, গোপনীয়তা এবং দায়িত্বশীল ব্যবহারের ওপর আমাদের গুরুত্ব।</p>
-        <div class="actions"><a class="btn" href="#account">Join the Community</a><a class="btn outline" href="#membership">Membership দেখুন</a></div>
-      </div>
-      <div class="hero-art" aria-hidden="true">♡</div>
-    </section>
-
-    <section id="categories">
-      <div class="section-head"><div><h2>Explore Categories</h2><p class="sub">বিভাগ বেছে নিয়ে কমিউনিটি ঘুরে দেখুন</p></div></div>
-      <div class="grid">
-        <article class="tile"><div class="ico">📷</div><h3>Photography</h3><p>ছবির বিভাগ</p></article>
-        <article class="tile"><div class="ico">🎬</div><h3>Video Library</h3><p>ভিডিওর বিভাগ</p></article>
-        <article class="tile"><div class="ico">✨</div><h3>Lifestyle</h3><p>লাইফস্টাইল ও সৃজনশীলতা</p></article>
-        <article class="tile"><div class="ico">🎨</div><h3>Art & Fashion</h3><p>শিল্প ও ফ্যাশন</p></article>
-      </div>
-    </section>
-
-    <section id="photos">
-      <div class="section-head"><div><h2>Photos</h2><p class="sub">সদস্যদের জন্য সংরক্ষিত গ্যালারি</p></div></div>
-      <div class="locked"><div class="lock">🔒</div><h3>Members-only Gallery</h3><p>এই ডেমো হোমপেজে কোনো ছবি বা ভিডিও প্রকাশ করা হয়নি। বাস্তব কনটেন্ট দেখার আগে কার্যকর লগইন, বয়স যাচাই ও মডারেশন ব্যবস্থা যুক্ত করতে হবে।</p><a class="btn" href="#account">Login / Register</a></div>
-    </section>
-
-    <section id="videos">
-      <div class="section-head"><div><h2>Videos</h2><p class="sub">ভিডিও লাইব্রেরি</p></div></div>
-      <div class="locked"><div class="lock">🎞️</div><h3>Video Area</h3><p>ভিডিও আপলোড বা প্রদর্শন এখনো সক্রিয় নয়। কনটেন্ট প্রকাশের আগে আপলোডারের বয়স, পরিচয়, অধিকার এবং সংশ্লিষ্ট সকল ব্যক্তির স্পষ্ট সম্মতি যাচাইয়ের ব্যবস্থা লাগবে।</p></div>
-    </section>
-
-    <section id="membership">
-      <div class="section-head"><div><h2>Membership</h2><p class="sub">সদস্যতার পরিকল্পনা — এখনো পেমেন্ট চালু হয়নি</p></div></div>
-      <div class="plans">
-        <article class="plan"><h3>Free Membership</h3><p>অ্যাকাউন্ট তৈরি, প্রোফাইল এবং অনুমোদিত কমিউনিটি ফিচার।</p><a class="btn outline" href="#account">Get Started</a></article>
-        <article class="plan featured"><h3>Premium Membership</h3><p>ভবিষ্যতে অতিরিক্ত সুবিধা যোগ করা হবে। মূল্য, পেমেন্ট ও শর্তাবলি যাচাই না হওয়া পর্যন্ত কোনো চার্জ নেওয়া হবে না।</p><a class="btn" href="#account">Coming Soon</a></article>
-      </div>
-    </section>
-
-    <section id="account">
-      <div class="section-head"><div><h2>Login / Register</h2><p class="sub">অ্যাকাউন্ট সুবিধা শিগগিরই যুক্ত হবে</p></div></div>
-      <div class="locked"><div class="lock">👤</div><h3>Account system not connected yet</h3><p>Supabase Authentication, প্রকৃত বয়স যাচাই এবং নিরাপদ প্রোফাইল ব্যবস্থা এখনো এই পেজের সঙ্গে সংযুক্ত নয়। এই বোতামগুলো আপাতত শুধু ডেমো।</p><button class="btn" type="button" onclick="alert('অ্যাকাউন্ট ব্যবস্থা এখনো তৈরি হচ্ছে।')">Continue</button></div>
-    </section>
-
-    <section id="upload">
-      <div class="section-head"><div><h2>Upload Content</h2><p class="sub">আপলোড সুবিধা এখনো বন্ধ</p></div></div>
-      <div class="locked"><div class="lock">⏳</div><h3>Uploads are not enabled</h3><p>নিরাপদ রিপোর্টিং, অ্যাডমিন অনুমোদন, কপিরাইট যাচাই এবং সম্মতি যাচাই তৈরি না হওয়া পর্যন্ত সদস্য আপলোড চালু করা হবে না।</p></div>
-    </section>
-
-    <div class="notice"><strong>নিরাপত্তা নোট:</strong> এই পেজটি শুধু প্রাথমিক ডিজাইন। এখানে কোনো বাস্তব বয়স যাচাই বা লগইন কার্যকর নয়। ১৮ বছরের কম বয়সী কারও কনটেন্ট, অননুমোদিত/গোপনে ধারণ করা কনটেন্ট, বা সম্মতিহীন কনটেন্ট কখনো আপলোড বা প্রকাশ করা যাবে না।</div>
-  </main>
-  <footer>© 2026 18+ Video Zone · Privacy · Terms · Report Abuse</footer>
-
-  <div class="modal" id="ageModal" role="dialog" aria-modal="true" aria-labelledby="ageTitle">
-    <div class="modal-card">
-      <div style="font-size:38px">🔞</div>
-      <h2 id="ageTitle">আপনার বয়স কি ১৮ বছর বা তার বেশি?</h2>
-      <p>এই ওয়েবসাইটটি শুধুমাত্র প্রাপ্তবয়স্কদের জন্য। প্রবেশ করে আপনি নিশ্চিত করছেন যে আপনার বয়স কমপক্ষে ১৮ বছর এবং আপনার এলাকার আইন অনুযায়ী প্রবেশের অনুমতি রয়েছে।</p>
-      <div class="modal-actions"><button class="btn" type="button" onclick="enterSite()">হ্যাঁ, ১৮+</button><a class="btn outline" href="https://www.google.com/">না, বের হয়ে যান</a></div>
-      <p style="font-size:11px;margin-bottom:0">ডেমো বয়স-নিশ্চিতকরণ; এটি পরিচয় বা বয়সের প্রকৃত যাচাই নয়।</p>
-    </div>
-  </div>
-  <script>
-    function enterSite(){document.getElementById('ageModal').style.display='none';}
-  </script>
-</body>
-</html>
+<div class="age" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="ageTitle"><div class="agebox"><div class="ageicon">🔞</div><h2 id="ageTitle">আপনার বয়স কি ১৮ বছর বা তার বেশি?</h2><p>এই সাইটটি কেবল প্রাপ্তবয়স্কদের জন্য। প্রবেশের মাধ্যমে আপনি নিশ্চিত করছেন যে আপনার বয়স কমপক্ষে ১৮ বছর এবং আপনার এলাকার আইন অনুযায়ী প্রবেশের অনুমতি রয়েছে।</p><button class="btn" onclick="enterAge()">হ্যাঁ, আমি ১৮+</button> <a class="btn secondary" href="https://www.google.com/">না, বের হয়ে যান</a><p style="font-size:11px">এটি প্রাথমিক age gate; পরিচয় বা বয়সের সরকারি যাচাই নয়।</p></div></div>
+<header><nav class="nav"><a class="logo" href="#"><b>18+</b> VIDEO GROUP</a><div class="navlinks"><a href="#home">হোম</a><a href="#videos">ভিডিও</a><a href="#photos">ছবি</a><a href="#stories">গল্প</a><a href="#categories">ক্যাটাগরি</a></div><div class="navright"><form class="search" onsubmit="searchContent(event)"><input id="q" placeholder="ভিডিও বা গল্প খুঁজুন..." aria-label="সার্চ"><button>⌕</button></form><a class="btn" href="#admin">Admin</a></div></nav></header>
+<main id="home">
+<section class="hero"><div><div class="eyebrow">18+ • PRIVATE • ADMIN PUBLISHED</div><h1>18+ VIDEO GROUP</h1><p>প্রাপ্তবয়স্কদের জন্য ভিডিও, ছবি ও গল্পের একটি সাজানো লাইব্রেরি। সব কনটেন্ট শুধু অনুমোদিত অ্যাডমিন প্রকাশ করবেন।</p><a class="btn" href="#videos">কনটেন্ট দেখুন</a></div></section>
+<section class="section" id="categories"><div class="sectionhead"><div><h2>ক্যাটাগরি</h2><p>আপনার পছন্দের বিভাগ বেছে নিন</p></div></div><div class="chips"><button class="chip active" onclick="filterCategory('all',this)">সব</button><button class="chip" onclick="filterCategory('video',this)">ভিডিও</button><button class="chip" onclick="filterCategory('photo',this)">ছবি</button><button class="chip" onclick="filterCategory('story',this)">গল্প</button><button class="chip" onclick="filterCategory('series',this)">সিরিজ</button><button class="chip" onclick="filterCategory('popular',this)">জনপ্রিয়</button></div></section>
+<section class="section" id="videos"><div class="sectionhead"><div><h2>নতুন ভিডিও</h2><p>সর্বশেষ প্রকাশিত ভিডিও</p></div><a class="more" href="#admin">সব দেখুন →</a></div><div class="cards" id="videoCards"><div class="empty">🎬 এখনো কোনো ভিডিও প্রকাশ করা হয়নি। অ্যাডমিন অনুমোদিত কনটেন্ট এখানে দেখা যাবে।</div></div></section>
+<section class="section" id="photos"><div class="sectionhead"><div><h2>ছবির গ্যালারি</h2><p>সাম্প্রতিক ছবি</p></div></div><div class="cards"><div class="empty">📷 এখনো কোনো ছবি প্রকাশ করা হয়নি।</div></div></section>
+<section class="section" id="stories"><div class="sectionhead"><div><h2>গল্প ও সিরিজ</h2><p>নতুন গল্প পড়ুন</p></div></div><div class="storygrid"><article class="story"><div class="symbol">📖</div><h3>গল্প শিগগিরই আসছে</h3><p>অ্যাডমিন প্রকাশ করলে নতুন গল্প এখানে দেখানো হবে।</p></article><article class="story"><div class="symbol">🎞️</div><h3>সিরিজ শিগগিরই আসছে</h3><p>পর্বভিত্তিক কনটেন্টের জন্য আলাদা বিভাগ।</p></article><article class="story"><div class="symbol">⭐</div><h3>জনপ্রিয় কনটেন্ট</h3><p>দর্শকের পছন্দের কনটেন্ট এখানে সাজানো হবে।</p></article></div></section>
+<section class="section" id="admin"><div class="admin"><div><h2>অ্যাডমিন কন্ট্রোল</h2><p>কনটেন্ট আপলোড ও প্রকাশের ক্ষমতা শুধু অনুমোদিত মালিকের থাকবে।</p></div><button class="btn" onclick="alert('অ্যাডমিন লগইন এখনো Supabase Authentication-এর সঙ্গে যুক্ত করা হয়নি।')">Admin Login</button></div></section>
+<div class="notice"><strong>নিরাপত্তা ও নিয়ম:</strong> কেবল আইনসম্মত, প্রাপ্তবয়স্কদের এবং সংশ্লিষ্ট সবার স্পষ্ট সম্মতিপূর্ণ কনটেন্ট প্রকাশ করা যাবে। অপ্রাপ্তবয়স্ক, সম্মতিহীন, গোপনে ধারণ করা বা অন্যের অধিকার লঙ্ঘনকারী কনটেন্ট নিষিদ্ধ। এই সংস্করণটি ফ্রন্টএন্ড ডিজাইন; বাস্তব লগইন, বয়স যাচাই, আপলোড ও ভিডিও স্টোরেজ এখনো সংযুক্ত নয়।</div>
+</main><footer>© 2026 18+ VIDEO GROUP · Privacy · Terms · Report Abuse</footer>
+<script>
+function enterAge(){sessionStorage.setItem('ageConfirmed','yes');document.getElementById('ageGate').style.display='none'}
+if(sessionStorage.getItem('ageConfirmed')==='yes')document.getElementById('ageGate').style.display='none';
+function searchContent(e){e.preventDefault();const q=document.getElementById('q').value.trim();if(!q)return;alert('“'+q+'” খোঁজার জন্য কনটেন্ট যুক্ত হলে সার্চ কাজ করবে।')}
+function filterCategory(cat,el){document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));el.classList.add('active');}
+</script>
+</body></html>
